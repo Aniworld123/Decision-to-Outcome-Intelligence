@@ -6,7 +6,7 @@ services:
       POSTGRES_USER: ${POSTGRES_USER:-opsmind}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-change-me-local-only}
     ports:
-      - "5432:5432"
+      - "127.0.0.1:5432:5432"
     volumes:
       - postgres_data:/var/lib/postgresql/data
     healthcheck:
@@ -19,7 +19,7 @@ services:
   redis:
     image: redis:7-alpine
     ports:
-      - "6379:6379"
+      - "127.0.0.1:6379:6379"
     healthcheck:
       test: ["CMD", "redis-cli", "ping"]
       interval: 5s
@@ -33,8 +33,10 @@ services:
     environment:
       APP_NAME: OPSMIND API
       ENVIRONMENT: development
+      AUTO_CREATE_SCHEMA: "true"
       DATABASE_URL: ${DATABASE_URL:-postgresql+psycopg://opsmind:change-me-local-only@postgres:5432/opsmind}
       REDIS_URL: ${REDIS_URL:-redis://redis:6379/0}
+      CORS_ORIGINS: '["http://localhost:3000"]'
     ports:
       - "${API_PORT:-8000}:8000"
     depends_on:
