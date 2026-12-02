@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560" role="img" aria-labelledby="title desc">
+<title id="title">OPSMIND — Decision-to-Outcome Intelligence</title>
+<desc id="desc">An enterprise intelligence network connecting decisions, teams, execution, evidence, risk and measurable outcomes.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071426"/><stop offset=".55" stop-color="#101d43"/><stop offset="1" stop-color="#17113b"/></linearGradient>
+  <radialGradient id="glowA"><stop stop-color="#176bd0" stop-opacity=".44"/><stop offset="1" stop-color="#176bd0" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glowB"><stop stop-color="#8b4be8" stop-opacity=".36"/><stop offset="1" stop-color="#8b4be8" stop-opacity="0"/></radialGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#42d8ff"/><stop offset=".52" stop-color="#7c7bff"/><stop offset="1" stop-color="#b56bff"/></linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#14294b" stop-opacity=".96"/><stop offset="1" stop-color="#101b38" stop-opacity=".92"/></linearGradient>
+  <linearGradient id="green" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#29d9c2"/><stop offset="1" stop-color="#88f0b4"/></linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="16"/></filter>
+  <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+  <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#8cb6ef" stroke-opacity=".055" stroke-width="1"/></pattern>
+</defs>
+<rect width="1600" height="560" rx="28" fill="url(#bg)"/>
+<rect width="1600" height="560" rx="28" fill="url(#grid)"/>
+<ellipse cx="1080" cy="250" rx="510" ry="340" fill="url(#glowA)"/>
+<ellipse cx="1430" cy="60" rx="360" ry="270" fill="url(#glowB)"/>
+<path d="M0 468C300 410 420 530 700 458S1210 405 1600 470" fill="none" stroke="#60baff" stroke-opacity=".14" stroke-width="2"/>
+<g transform="translate(76 82)">
+  <path d="M4 34C20 3 57 2 75 28L99 62C117 88 154 83 168 55M4 88C20 119 57 120 75 94L99 60C117 34 154 39 168 67" fill="none" stroke="url(#accent)" stroke-width="13" stroke-linecap="round"/>
+  <circle cx="4" cy="34" r="7" fill="#4bdcff"/><circle cx="168" cy="55" r="7" fill="#ac71ff"/>
+  <text x="198" y="76" fill="#f4f8ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="64" font-weight="800" letter-spacing="2">OPSMIND</text>
+  <text x="4" y="168" fill="#ffffff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="33" font-weight="700">Decision-to-Outcome Intelligence</text>
+  <text x="4" y="211" fill="#b8c8e8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25" font-weight="600">Trí tuệ vận hành doanh nghiệp</text>
+  <text x="4" y="253" fill="#aebed9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">Connect data, decisions, execution, evidence and measurable outcomes.</text>
+  <g transform="translate(0 300)">
+    <rect width="188" height="46" rx="23" fill="#0b806e" fill-opacity=".22" stroke="#44d9c4" stroke-opacity=".75"/>
+    <text x="94" y="29" fill="#8bf4dc" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700">OPEN SOURCE</text>
+    <rect x="204" width="190" height="46" rx="23" fill="#2355a1" fill-opacity=".26" stroke="#51aeff" stroke-opacity=".75"/>
+    <text x="299" y="29" fill="#a8d7ff" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700">ENTERPRISE OPS</text>
+    <rect x="410" width="152" height="46" rx="23" fill="#64399c" fill-opacity=".28" stroke="#b37aff" stroke-opacity=".75"/>
+    <text x="486" y="29" fill="#d7b7ff" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700">AI-OPTIONAL</text>
+  </g>
+</g>
+<!-- connected business domains -->
+<g fill="none" stroke="url(#accent)" stroke-width="2.5" stroke-opacity=".78">
+  <path d="M930 132C1005 132 1008 176 1070 176"/>
+  <path d="M930 238C1010 238 1000 278 1070 278"/>
+  <path d="M930 350C1000 350 1010 390 1070 390"/>
+  <path d="M850 238C790 238 788 176 730 176"/>
+  <path d="M850 280C785 280 790 390 730 390"/>
+</g>
+<g filter="url(#soft)" opacity=".5"><circle cx="900" cy="260" r="120" fill="#347dff"/></g>
+<g transform="translate(826 174)">
+  <circle cx="80" cy="80" r="93" fill="#142c5a" stroke="#5bafff" stroke-opacity=".7" stroke-width="2"/>
+  <circle cx="80" cy="80" r="72" fill="none" stroke="#6a8eff" stroke-opacity=".35" stroke-dasharray="4 8" stroke-width="2"/>
+  <g fill="none" stroke="url(#accent)" stroke-width="3" stroke-linecap="round">
+    <path d="M80 25L48 49 43 83 61 116 80 130 100 116 118 83 112 49Z"/>
+    <path d="M48 49L80 62 112 49M43 83L80 94 118 83M61 116L80 94 100 116M80 25V62V94V130"/>
+    <path d="M48 49L43 83M112 49L118 83"/>
+  </g>
+  <g fill="#8be4ff"><circle cx="80" cy="25" r="5"/><circle cx="48" cy="49" r="5"/><circle cx="112" cy="49" r="5"/><circle cx="43" cy="83" r="5"/><circle cx="118" cy="83" r="5"/><circle cx="61" cy="116" r="5"/><circle cx="100" cy="116" r="5"/><circle cx="80" cy="94" r="6"/></g>
+  <rect x="10" y="148" width="140" height="42" rx="12" fill="#152b59" stroke="#6d8dff" stroke-width="1.5"/>
+  <text x="80" y="175" text-anchor="middle" fill="#e7edff" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="700">OPSMIND CORE</text>
+</g>
+<!-- business module cards -->
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+  <g transform="translate(1068 133)">
+    <rect width="200" height="78" rx="16" fill="url(#panel)" stroke="#49d5ff" stroke-opacity=".72"/>
+    <circle cx="37" cy="39" r="20" fill="#174a78"/><path d="M27 45V31L47 40L27 49" fill="none" stroke="#8cecff" stroke-width="2.5" stroke-linejoin="round"/>
+    <text x="70" y="34" fill="#eaf4ff" font-size="17" font-weight="700">MARKETING</text><text x="70" y="55" fill="#9eb6d4" font-size="12">Campaign · ROI</text>
+  </g>
+  <g transform="translate(1068 239)">
+    <rect width="200" height="78" rx="16" fill="url(#panel)" stroke="#8a83ff" stroke-opacity=".72"/>
+    <circle cx="37" cy="39" r="20" fill="#33336f"/><path d="M24 48L32 40L38 44L50 29M45 29H50V34" fill="none" stroke="#c0b8ff" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="70" y="34" fill="#eaf4ff" font-size="17" font-weight="700">SALES</text><text x="70" y="55" fill="#9eb6d4" font-size="12">Pipeline · Revenue</text>
+  </g>
+  <g transform="translate(1068 345)">
+    <rect width="200" height="78" rx="16" fill="url(#panel)" stroke="#36d7c2" stroke-opacity=".72"/>
+    <circle cx="37" cy="39" r="20" fill="#155d61"/><path d="M27 31H47V47H27ZM32 27V35M42 27V35M32 41H42" fill="none" stroke="#9af6df" stroke-width="2.4"/>
+    <text x="70" y="34" fill="#eaf4ff" font-size="17" font-weight="700">ADMIN & OPS</text><text x="70" y="55" fill="#9eb6d4" font-size="12">Workflow · Ownership</text>
+  </g>
+</g>
+<!-- outcomes rail -->
+<g transform="translate(1300 122)" font-family="Inter,Segoe UI,Arial,sans-serif">
+  <rect width="245" height="322" rx="20" fill="#09172c" stroke="#6c85c9" stroke-opacity=".65"/>
+  <text x="22" y="34" fill="#dceaff" font-size="15" font-weight="700">OUTCOME INTELLIGENCE</text>
+  <text x="22" y="58" fill="#7e9bbd" font-size="11">Illustrative metrics · sample view</text>
+  <g>
+    <rect x="18" y="78" width="96" height="64" rx="10" fill="#102b48" stroke="#2bbfca" stroke-opacity=".55"/>
+    <text x="30" y="100" fill="#90aac9" font-size="10">DELIVERY</text><text x="30" y="127" fill="#6ee4c5" font-size="25" font-weight="700">92%</text>
+    <rect x="129" y="78" width="98" height="64" rx="10" fill="#192446" stroke="#9a7bff" stroke-opacity=".55"/>
+    <text x="141" y="100" fill="#90aac9" font-size="10">RISK SIGNALS</text><text x="141" y="127" fill="#c7b5ff" font-size="25" font-weight="700">07</text>
+  </g>
+  <text x="22" y="174" fill="#c3d3ea" font-size="12" font-weight="700">OUTCOME TREND</text>
+  <path d="M22 263H222M22 220H222M22 242H222" stroke="#557092" stroke-opacity=".28"/>
+  <path d="M22 249L48 240L73 245L98 220L123 228L148 203L173 211L198 183L222 192" fill="none" stroke="url(#green)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M22 249L48 240L73 245L98 220L123 228L148 203L173 211L198 183L222 192V263H22Z" fill="#31d8bb" fill-opacity=".09"/>
+  <text x="22" y="293" fill="#86a0bf" font-size="10">Evidence-backed • Human-reviewed</text>
+</g>
+<g transform="translate(78 500)" font-family="Inter,Segoe UI,Arial,sans-serif">
+  <text x="0" y="0" fill="#839cbd" font-size="12" letter-spacing="2">DATA</text><path d="M48 -5H98" stroke="#6d91c5" stroke-width="1.5"/><path d="M91 -10L99 -5L91 0" fill="none" stroke="#6d91c5" stroke-width="1.5"/>
+  <text x="115" y="0" fill="#b8b8ff" font-size="12" letter-spacing="2">DECISION</text><path d="M211 -5H261" stroke="#6d91c5" stroke-width="1.5"/><path d="M254 -10L262 -5L254 0" fill="none" stroke="#6d91c5" stroke-width="1.5"/>
+  <text x="278" y="0" fill="#8be4df" font-size="12" letter-spacing="2">EXECUTION</text><path d="M375 -5H425" stroke="#6d91c5" stroke-width="1.5"/><path d="M418 -10L426 -5L418 0" fill="none" stroke="#6d91c5" stroke-width="1.5"/>
+  <text x="443" y="0" fill="#9fe9bb" font-size="12" letter-spacing="2">OUTCOME</text>
+</g>
+</svg>
