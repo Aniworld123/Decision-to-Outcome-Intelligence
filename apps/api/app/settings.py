@@ -13,6 +13,7 @@ class Settings(BaseSettings):
     database_url: str = "postgresql+psycopg://opsmind:opsmind@localhost:5432/opsmind"
     redis_url: str = "redis://localhost:6379/0"
     cors_origins: list[str] = ["http://localhost:3000"]
+    auto_create_schema: bool = True
 
 
 settings = Settings()
