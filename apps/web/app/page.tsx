@@ -15,6 +15,7 @@ type Decision = {
   department: string | null;
   current_revision: number;
   created_at: string;
+  updated_at: string;
 };
 
 type DecisionDetail = Decision & {
