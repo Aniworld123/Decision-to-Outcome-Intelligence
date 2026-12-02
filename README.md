@@ -8,6 +8,11 @@
   <strong>The intelligence layer connecting enterprise decisions to business outcomes.</strong>
 </p>
 
+<p align="center">
+  <a href="https://github.com/Aniworld123/Decision-to-Outcome-Intelligence/actions/workflows/api-tests.yml"><img src="https://github.com/Aniworld123/Decision-to-Outcome-Intelligence/actions/workflows/api-tests.yml/badge.svg" alt="API tests" /></a>
+  <a href="https://github.com/Aniworld123/Decision-to-Outcome-Intelligence/actions/workflows/web-build.yml"><img src="https://github.com/Aniworld123/Decision-to-Outcome-Intelligence/actions/workflows/web-build.yml/badge.svg" alt="Web build" /></a>
+</p>
+
 OPSMIND is an open-source operational intelligence platform designed to connect business objectives, decisions, commitments, execution, dependencies, evidence, risks, and measured outcomes into an auditable model.
 
 > **Project stage:** Decision Ledger MVP foundation. It is a local evaluation build and is not production-ready.
@@ -23,6 +28,18 @@ Business context is fragmented across meetings, email, documents, spreadsheets, 
 5. Did execution produce the intended outcome?
 
 Its product thesis is **decision-to-outcome traceability** — not another ERP, CRM, task manager, or chatbot.
+
+## Current working slice: Decision Ledger
+
+The first vertical slice is implemented in the API and local web workspace:
+
+- Create, list, read, and revise decision records.
+- Preserve revision snapshots and basic audit entries.
+- Register evidence metadata with an optional source URL.
+- Add owner-assigned commitments to a decision.
+- Browse and inspect decision history in the web UI.
+
+API routes are documented in [apps/api/README.md](apps/api/README.md) and exposed through OpenAPI at `/docs` when running locally.
 
 ## MVP capabilities
 
