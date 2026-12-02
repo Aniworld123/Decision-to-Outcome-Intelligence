@@ -1,6 +1,12 @@
 # OPSMIND — Decision-to-Outcome Intelligence
 
-**The intelligence layer connecting enterprise decisions to business outcomes.**
+<p align="center">
+  <img src="docs/assets/opsmind-hero.svg" alt="OPSMIND — Decision-to-Outcome Intelligence" width="100%" />
+</p>
+
+<p align="center">
+  <strong>The intelligence layer connecting enterprise decisions to business outcomes.</strong>
+</p>
 
 OPSMIND is an open-source operational intelligence platform designed to connect business objectives, decisions, commitments, execution, dependencies, evidence, risks, and measured outcomes into an auditable model.
 
@@ -35,6 +41,7 @@ apps/
   api/                 FastAPI service
   web/                 Next.js web application
 docs/
+  assets/              Repository illustrations
   product/             Product requirements
   architecture/        Architecture and domain model
   api/                 API conventions
