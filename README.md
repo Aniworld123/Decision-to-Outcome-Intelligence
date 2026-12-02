@@ -1,0 +1,93 @@
+# OPSMIND — Decision-to-Outcome Intelligence
+
+**The intelligence layer connecting enterprise decisions to business outcomes.**
+
+OPSMIND is an open-source operational intelligence platform designed to connect business objectives, decisions, commitments, execution, dependencies, evidence, risks, and measured outcomes into an auditable model.
+
+> **Project stage:** early foundation / MVP development. This repository is not yet production-ready.
+
+## Why OPSMIND?
+
+Business context is fragmented across meetings, email, documents, spreadsheets, and specialist systems. OPSMIND aims to help organizations answer:
+
+1. What is happening?
+2. Why is it happening?
+3. Which decisions, teams, people, and dependencies are involved?
+4. What is at risk, and what evidence supports that assessment?
+5. Did execution produce the intended outcome?
+
+Its product thesis is **decision-to-outcome traceability** — not another ERP, CRM, task manager, or chatbot.
+
+## MVP capabilities
+
+- **Decision Ledger:** record decisions, rationale, owners, revisions, and evidence.
+- **Commitments & Dependencies:** connect decisions to owned work and upstream blockers.
+- **Relationship Graph:** traverse typed relationships between objectives, decisions, tasks, risks, evidence, and outcomes.
+- **Explainable Risk Radar:** start with deterministic rules whose inputs and triggering conditions are visible.
+- **Auditability:** preserve who changed what and when.
+
+AI is optional and must not be the source of truth. AI explanations must cite authorized evidence and remain subject to human review.
+
+## Repository structure
+
+```text
+apps/
+  api/                 FastAPI service
+  web/                 Next.js web application
+docs/
+  product/             Product requirements
+  architecture/        Architecture and domain model
+  api/                 API conventions
+  security/            Security principles
+examples/              Synthetic use cases
+infra/                 Local development support
+.github/               CI and contribution templates
+```
+
+## Quick start
+
+### Prerequisites
+- Docker Engine and Docker Compose
+- Node.js 22+ (for local frontend development)
+- Python 3.12+ (for local backend development)
+
+### Run infrastructure and services
+
+```bash
+cp .env.example .env
+docker compose up --build
+```
+
+- Web: http://localhost:3000
+- API docs: http://localhost:8000/docs
+- Health: http://localhost:8000/health
+
+The initial API and web app are foundations. Business modules, database migrations, authentication, and risk processing will be implemented incrementally.
+
+## Product principles
+
+- Evidence-first: material assertions link to inspectable source records.
+- Decision-centric: decisions and rationale are first-class records.
+- Accountability-aware: ownership is explicit, not inferred.
+- Outcome-driven: execution is connected to measurable results.
+- Explainable: alerts expose their rule and input records.
+- Human-in-control: no autonomous approvals or high-impact personnel decisions.
+- Secure-by-default: tenant isolation, least privilege, and auditability.
+
+## Documentation
+
+- [Product requirements](docs/product/PRD.md)
+- [Architecture](docs/architecture/ARCHITECTURE.md)
+- [Domain and database model](docs/architecture/DATABASE_SCHEMA.md)
+- [Event specification](docs/architecture/EVENT_SPEC.md)
+- [API conventions](docs/api/API_CONVENTIONS.md)
+- [Security model](docs/security/SECURITY.md)
+- [Roadmap](ROADMAP.md)
+
+## License
+
+Apache-2.0. See [LICENSE](LICENSE).
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Product and architecture discussions are especially welcome while the project is in its early stage.
