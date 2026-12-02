@@ -1,0 +1,24 @@
+name: Project foundation checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  required-files:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify required project files
+        run: |
+          test -f README.md
+          test -f LICENSE
+          test -f docs/product/PRD.md
+          test -f ROADMAP.md
+          test -f docs/architecture/ARCHITECTURE.md
+          test -f docs/architecture/DATABASE_SCHEMA.md
+          test -f apps/api/app/main.py
