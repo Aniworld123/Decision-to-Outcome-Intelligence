@@ -10,7 +10,7 @@
 
 OPSMIND is an open-source operational intelligence platform designed to connect business objectives, decisions, commitments, execution, dependencies, evidence, risks, and measured outcomes into an auditable model.
 
-> **Project stage:** early foundation / MVP development. This repository is not yet production-ready.
+> **Project stage:** Decision Ledger MVP foundation. It is a local evaluation build and is not production-ready.
 
 ## Why OPSMIND?
 
@@ -31,6 +31,8 @@ Its product thesis is **decision-to-outcome traceability** — not another ERP, 
 - **Relationship Graph:** traverse typed relationships between objectives, decisions, tasks, risks, evidence, and outcomes.
 - **Explainable Risk Radar:** start with deterministic rules whose inputs and triggering conditions are visible.
 - **Auditability:** preserve who changed what and when.
+
+The first API slice supports creating, listing, reading, and revising decisions, plus attaching evidence metadata and commitments. The web app includes a local Decision Ledger workspace.
 
 AI is optional and must not be the source of truth. AI explanations must cite authorized evidence and remain subject to human review.
 
@@ -66,10 +68,11 @@ docker compose up --build
 ```
 
 - Web: http://localhost:3000
+- Decision Ledger API: http://localhost:8000/api/v1/decisions
 - API docs: http://localhost:8000/docs
 - Health: http://localhost:8000/health
 
-The initial API and web app are foundations. Business modules, database migrations, authentication, and risk processing will be implemented incrementally.
+The current MVP supports the first Decision Ledger workflow. Database schema creation is automatic only in development mode; reviewed migrations, authentication, RBAC, tenant isolation, and hardened evidence storage are still required.
 
 ## Product principles
 
